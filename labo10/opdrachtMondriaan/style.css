@@ -1,0 +1,9 @@
+body{font-family:Arial,sans-serif;color:#222}.kunstwerk-mini{height:190px;background:
+linear-gradient(90deg,transparent 0 22%,#111 22% 25%,transparent 25% 68%,#111 68% 71%,transparent 71%),
+linear-gradient(0deg,transparent 0 30%,#111 30% 34%,transparent 34% 68%,#111 68% 72%,transparent 72%),
+linear-gradient(90deg,#f5f5f5 0 22%,#e1281a 22% 48%,#f5f5f5 48% 68%,#f4d94c 68% 100%);border:1px solid #ddd}
+.schilderij{max-width:900px;margin:12px auto 30px;min-height:330px}
+.vak{border:7px solid #080808;min-height:160px}.a{height:160px;border-width:0 7px 7px 0;background:#fff}.d{height:170px;border-width:7px 7px 0 0;background:#005d9f}
+.c{height:210px;border-width:0 0 7px 7px;background:#dc281a}.e{height:120px;border-width:7px 7px 0 7px;background:#fff}
+.f{height:65px;border-width:7px 0 7px 7px;background:#fff}.g{height:55px;border-width:0 0 0 7px;background:#f2e079}
+@media(max-width:575.98px){.schilderij{min-height:250px}.a{height:100px}.d{height:110px}.c{height:145px}.e{height:85px}.f{height:45px}.g{height:40px}}

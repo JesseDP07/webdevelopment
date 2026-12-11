@@ -1,0 +1,4 @@
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#252a34}.hero{background:linear-gradient(135deg,#243b55,#416788)}
+.avatar{width:190px;height:190px;border-radius:50%;background:#dbeafe;color:#1d4ed8;display:grid;place-items:center;font-size:3.5rem;font-weight:800;margin:auto}
+.interest-icon{height:125px;display:grid;place-items:center;font-size:3.5rem;background:#eef4fb}.card{border:0;box-shadow:0 8px 25px #14213d12}
+.contact{background:#f1f5f9}
